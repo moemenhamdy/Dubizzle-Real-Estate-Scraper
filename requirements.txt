@@ -1,0 +1,18 @@
+# Dubizzle Real Estate Scraper v3.0 — Dependencies
+
+# Web scraping and automation
+playwright>=1.40.0
+beautifulsoup4>=4.12.2
+lxml>=5.0.0
+
+# CLI and terminal UI
+colorama>=0.4.6
+inquirer>=3.1.4
+rich>=13.7.0
+setuptools>=65.5.0
+
+# Excel export
+openpyxl>=3.1.2
+
+# Utilities
+python-dateutil>=2.8.2
