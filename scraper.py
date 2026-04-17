@@ -101,7 +101,7 @@ class DubizzleScraper:
         console.print("🚀 Launching browser...", style="bold cyan")
 
         browser = await playwright.chromium.launch(
-            headless=False,
+            headless=True,
             args=BROWSER_ARGS,
             ignore_default_args=["--enable-automation"],
         )
